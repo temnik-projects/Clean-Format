@@ -21,5 +21,5 @@ CleanFormat strips all styling layers and control characters, delivering raw, pr
 
 ## Security & VirusTotal Scan
 
-* **VirusTotal Report:** [View Scan Results](https://www.virustotal.com/gui/file/723d599eb4f67110812361a4329af81f2f789a33f0c116edb77707cbac613b36?nocache=1))
+* **VirusTotal Report:** [View Scan Results](https://www.virustotal.com/gui/file/723d599eb4f67110812361a4329af81f2f789a33f0c116edb77707cbac613b36?nocache=1)
 * **SHA-256 Checksum:** `723d599eb4f67110812361a4329af81f2f789a33f0c116edb77707cbac613b36`
